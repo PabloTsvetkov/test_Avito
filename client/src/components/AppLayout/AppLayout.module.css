@@ -1,0 +1,16 @@
+.main {
+  overflow-x: auto;
+  background: var(--ui-page-bg);
+}
+
+.mainCard {
+  overflow-x: auto;
+  background: var(--ui-page-bg-card);
+}
+
+.content {
+  width: 100%;
+  min-width: 800px;
+  max-width: 1399px;
+  margin: 0 auto;
+}

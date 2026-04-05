@@ -1,0 +1,50 @@
+.root {
+  width: 280px;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.panelCard {
+  border: 0;
+}
+
+.sectionHeaderButton {
+  width: 100%;
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+.chevronOpened {
+  transform: rotate(180deg);
+}
+
+.revisionLabel {
+  max-width: 170px;
+  line-height: 1.2;
+}
+
+.divider {
+  border-color: var(--ui-divider);
+}
+
+.resetButton {
+  width: 280px;
+  min-width: 280px;
+  max-width: 280px;
+  display: block;
+  margin-top: 8px;
+  background: var(--ui-surface) !important;
+  color: var(--ui-black-85) !important;
+  border: 0;
+  justify-content: center;
+  text-align: center;
+}
+
+.resetButton:disabled,
+.resetButton[data-disabled='true'] {
+  background: var(--ui-surface);
+  color: var(--ui-text-secondary);
+  opacity: 1;
+}

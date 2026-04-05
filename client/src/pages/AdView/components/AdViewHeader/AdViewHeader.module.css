@@ -1,0 +1,80 @@
+.title {
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 40px;
+  color: var(--ui-text-soft);
+}
+
+.price {
+  font-size: 40px;
+  line-height: 40px;
+  font-weight: 500;
+  color: var(--ui-text-soft);
+}
+
+.editButton {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: stretch;
+  width: 170px;
+  height: 38px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--ui-primary);
+  color: #f3f3f3;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.editButtonInner {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.editButtonLabel {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.editButtonSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.editButtonSection svg {
+  display: block;
+}
+
+.editButton:hover {
+  background-color: var(--ui-primary-hover);
+  color: #f3f3f3;
+}
+
+.editIcon {
+  flex-shrink: 0;
+  color: #f3f3f3;
+}
+
+.metaRow {
+  margin-top: 8px;
+}
+
+.datesBlock {
+  text-align: right;
+}
+
+.dateText {
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--ui-text-secondary);
+  line-height: 1.35;
+}

@@ -1,0 +1,106 @@
+.cardGrid {
+  width: 200px;
+  height: 268px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
+
+.cardList {
+  display: grid !important;
+  grid-template-columns: 179px minmax(0, 1fr) !important;
+  align-items: stretch;
+  width: 100% !important;
+  min-height: 132px;
+  height: 132px;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  flex-direction: initial !important;
+}
+
+.imagePlaceholder {
+  background-color: var(--mantine-color-gray-0);
+  width: 200px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardList .imagePlaceholder {
+  width: 179px;
+  height: 100%;
+  border-radius: 0;
+}
+
+.content {
+  padding: 0 12px 10px;
+  min-width: 0;
+}
+
+.cardList .content {
+  padding: 12px 14px;
+  justify-content: center;
+}
+
+.categoryBadge {
+  width: fit-content;
+  height: 22px;
+  margin-top: -11px;
+  z-index: 2;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.categoryList {
+  font-size: 14px;
+  color: var(--ui-text-secondary);
+}
+
+.title {
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--ui-text-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price {
+  font-size: 16px;
+  color: var(--ui-text-secondary);
+}
+
+.revisionTag {
+  width: 155px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--ui-alert-warning-bg);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+
+.revisionDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ui-alert-warning-fg);
+  flex-shrink: 0;
+}
+
+.revisionText {
+  color: var(--ui-alert-warning-fg);
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+}
+

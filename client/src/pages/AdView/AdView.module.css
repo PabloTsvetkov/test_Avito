@@ -1,0 +1,19 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  background: var(--ui-page-bg-card);
+}
+
+.divider {
+  margin: 32px 0;
+  border-color: var(--ui-divider);
+}
+
+.topContent {
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.statusBox {
+  min-height: 320px;
+}

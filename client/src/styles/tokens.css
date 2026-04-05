@@ -1,0 +1,85 @@
+:root {
+  --ui-page-bg: #f7f5f8;
+  --ui-page-bg-card: #ffffff;
+  --ui-surface: #ffffff;
+  --ui-surface-muted: #fcfcfc;
+  --ui-text-main: #1e1e1e;
+  --ui-text-soft: rgba(0, 0, 0, 0.85);
+  --ui-text-secondary: #848388;
+  --ui-text-muted: #b4b3b5;
+  --ui-placeholder: rgba(0, 0, 0, 0.25);
+  --ui-icon-muted: #a8a8a8;
+
+  --ui-black-85: rgba(0, 0, 0, 0.85);
+  --ui-border: #d9d9d9;
+  --ui-divider: #f0f0f0;
+  --ui-required: #ff4d4f;
+  --ui-error: #ec221f;
+  --ui-focus: #40a9ff;
+  --ui-warning: #ff9f40;
+  --ui-white: #ffffff;
+  --ui-primary: #1890ff;
+  --ui-primary-hover: #1478e6;
+  --ui-button-disabled: #d9d9d9;
+  --ui-button-disabled-text: #5a5a5a;
+  --ui-disabled-text-on-primary: rgba(0, 0, 0, 0.35);
+  --ui-alert-warning-bg: #f9f1e6;
+  --ui-alert-warning-fg: #faad14;
+  --ui-alert-warning-icon-bg: #fa8c16;
+  --ui-alert-warning-icon-fg: #f9f1e6;
+  --ui-success-bg: #f6fff4;
+  --ui-success-border: #99e099;
+  --ui-error-bg: #fff5f5;
+  --ui-error-border: #ffccc7;
+  --ui-notification-text: rgba(0, 0, 0, 0.85);
+  --ui-shadow-alert:
+    0 1px 2px rgb(16 24 40 / 6%),
+    0 4px 8px -2px rgb(16 24 40 / 8%),
+    0 12px 20px -4px rgb(16 24 40 / 10%);
+
+  --ui-radius-8: 8px;
+  --ui-control-height: 32px;
+
+  --ui-input-focus-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+[data-mantine-color-scheme='dark'] {
+  --ui-page-bg: #15171b;
+  --ui-page-bg-card: #1a1d22;
+  --ui-surface: #1f2329;
+  --ui-surface-muted: #20242a;
+  --ui-text-main: #eef1f6;
+  --ui-text-soft: rgba(238, 241, 246, 0.92);
+  --ui-text-secondary: #a9acb2;
+  --ui-text-muted: #8f949d;
+  --ui-placeholder: rgba(238, 241, 246, 0.4);
+  --ui-icon-muted: #8f949d;
+
+  --ui-black-85: rgba(238, 241, 246, 0.92);
+  --ui-border: #3a404a;
+  --ui-divider: #343a44;
+  --ui-required: #ff7875;
+  --ui-error: #ff7875;
+  --ui-focus: #5aa9ff;
+  --ui-warning: #f8b35a;
+  --ui-white: #1f2329;
+  --ui-primary: #3b8cff;
+  --ui-primary-hover: #5a9dff;
+  --ui-button-disabled: #2f343d;
+  --ui-button-disabled-text: #9fa6b1;
+  --ui-disabled-text-on-primary: rgba(159, 166, 177, 0.8);
+  --ui-alert-warning-bg: #34281a;
+  --ui-alert-warning-fg: #f6bb67;
+  --ui-alert-warning-icon-bg: #a55f16;
+  --ui-alert-warning-icon-fg: #fff0d9;
+  --ui-success-bg: #1f2d1f;
+  --ui-success-border: #3f7a44;
+  --ui-error-bg: #322124;
+  --ui-error-border: #8f4d53;
+  --ui-notification-text: rgba(238, 241, 246, 0.92);
+  --ui-shadow-alert:
+    0 1px 2px rgb(0 0 0 / 28%),
+    0 8px 16px -4px rgb(0 0 0 / 42%);
+
+  --ui-input-focus-shadow: 0 0 0 2px rgb(90 169 255 / 22%);
+}

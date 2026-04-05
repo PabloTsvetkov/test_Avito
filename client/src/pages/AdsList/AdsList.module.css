@@ -1,0 +1,21 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: calc(100vh - 96px);
+  min-height: 0;
+}
+
+.contentRow {
+  min-height: 0;
+  flex: 1;
+}
+
+.results {
+  flex: 1;
+  min-height: 0;
+}
+
+.statusBox {
+  height: 100%;
+}

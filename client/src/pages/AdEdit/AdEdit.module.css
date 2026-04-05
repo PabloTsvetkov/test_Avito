@@ -1,0 +1,207 @@
+.page {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 100%;
+  padding: 32px 32px 48px;
+  background: var(--ui-page-bg-card);
+}
+
+.pageTitle {
+  display: block;
+  width: 100%;
+  height: 40px;
+  margin: 0 0 18px;
+  padding: 0;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 40px;
+  color: var(--ui-black-85);
+  text-align: left;
+}
+
+.divider {
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin: 18px 0;
+  padding: 0;
+  border: 0;
+  background: var(--ui-divider);
+}
+
+.field {
+  max-width: 456px;
+}
+
+.titleField {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ui-black-85);
+  text-align: left;
+}
+
+.specsList {
+  margin-top: 8px;
+}
+
+.priceRow {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  align-items: stretch;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.priceAiWrap {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.priceAiInner {
+  margin-top: auto;
+}
+
+.priceField {
+  flex: 0 0 auto;
+  width: 456px;
+  max-width: 100%;
+}
+
+.aiButton {
+  flex-shrink: 0;
+  height: 32px;
+  padding: 5px 12px;
+  border-radius: var(--ui-radius-8);
+  background: var(--ui-alert-warning-bg) !important;
+  color: var(--ui-alert-warning-fg) !important;
+  border: none !important;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.aiButton:hover {
+  background: var(--ui-alert-warning-bg) !important;
+  color: var(--ui-alert-warning-fg) !important;
+}
+
+.aiButton:disabled {
+  opacity: 1;
+  cursor: wait;
+}
+
+.aiButton :global(.mantine-Button-section[data-position='left']) {
+  color: var(--ui-alert-warning-fg);
+}
+
+.aiButton span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.descriptionWrap {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 942px;
+}
+
+.descriptionActions {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 942px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.counter {
+  flex-shrink: 0;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--ui-text-muted);
+}
+
+.actions {
+  margin-top: 18px;
+}
+
+.saveButton {
+  height: 38px;
+  padding: 8px 16px;
+  border-radius: var(--ui-radius-8);
+  background: var(--ui-primary) !important;
+  color: #f3f3f3 !important;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  border: none !important;
+}
+
+.saveButton:disabled,
+.saveButton[data-disabled='true'] {
+  background: var(--ui-button-disabled) !important;
+  color: var(--ui-disabled-text-on-primary) !important;
+  opacity: 1 !important;
+}
+
+.cancelButton {
+  height: 38px;
+  padding: 8px 16px;
+  border-radius: var(--ui-radius-8);
+  background: var(--ui-button-disabled) !important;
+  color: var(--ui-button-disabled-text) !important;
+  border: none !important;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.llmDropdown {
+  width: 390px;
+  padding: 12px;
+}
+
+.llmTitle {
+  margin-bottom: 4px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--ui-black-85);
+}
+
+.llmTitleError {
+  margin-bottom: 4px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--ui-error);
+}
+
+.llmText {
+  white-space: pre-line;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--ui-text-soft);
+  overflow-wrap: anywhere;
+}
+
+.popupButtons {
+  margin-top: 8px;
+}

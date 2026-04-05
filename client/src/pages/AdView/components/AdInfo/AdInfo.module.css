@@ -1,0 +1,97 @@
+.root {
+  min-width: 320px;
+}
+
+.revisionAlert {
+  box-sizing: border-box;
+  width: 512px;
+  max-width: 100%;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--ui-alert-warning-bg);
+  box-shadow: var(--ui-shadow-alert);
+}
+
+.revisionAlertHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0;
+}
+
+.revisionAlertTitle {
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--ui-text-soft);
+}
+
+.revisionIconBadge {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--ui-alert-warning-icon-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.revisionIconMark {
+  color: var(--ui-alert-warning-icon-fg);
+}
+
+.revisionIconMark svg {
+  display: block;
+}
+
+.revisionAlertBody {
+  margin-top: 14px;
+  padding-top: 4px;
+  padding-bottom: 2px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ui-text-soft);
+}
+
+.revisionAlertIntro {
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.missingFields {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--ui-text-soft);
+}
+
+.specsList {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.specRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.specName {
+  flex-shrink: 0;
+  color: var(--ui-text-secondary);
+}
+
+.specValue {
+  color: var(--ui-text-soft);
+}
